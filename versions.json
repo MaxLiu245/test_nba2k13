@@ -4,8 +4,22 @@
     {
       "version": 20261231,
       "date": "2026/12/31",
-      "title": "安东尼·戴维斯 34 项能力 99（测试名单）",
-      "file": "roster_20261231.bin",
+      "title": "Roster 20261231 v421 - 555 modern players",
+      "file": "roster_20261231_v421_555.bin",
+      "sha256": "4a85b10d5a381a8cd5ccd82b9df72827968af93cc26a0898fb21a35ea719d226"
+    },
+    {
+      "version": 2013,
+      "date": "ORIGINAL",
+      "title": "Initial roster",
+      "file": "roster_original.bin",
+      "sha256": "ca304091987a54939780121154e3bb25521a79287ac86ecc26b9b1ef2093cbc1"
+    },
+    {
+      "version": 99,
+      "date": "2026/12/31",
+      "title": "Test only AD 99",
+      "file": "roster_test_AD_99.bin",
       "sha256": "d510c4860e1bbc61625e93a0306885dcd2355da6d8869ae489e3be48a384408c"
     }
   ]
